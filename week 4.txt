@@ -1,0 +1,249 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "id": "37aa7520-b043-4184-9c75-c17333de935a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "\n",
+      "===TUPLE EXAMPLE===\n",
+      "Tuple: (10.5, 20.3, 10.5)\n",
+      "first coordinate: 10.5\n"
+     ]
+    }
+   ],
+   "source": [
+    "#----------------------\n",
+    "print(\"\\n===TUPLE EXAMPLE===\")\n",
+    "coordinates=(10.5,20.3,10.5)\n",
+    "print(\"Tuple:\",coordinates)\n",
+    "print(\"first coordinate:\",coordinates[0])\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 9,
+   "id": "dba2364a-6b60-4c37-b4b0-eb16f04c7a8d",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "\n",
+      "===TUPLE EXAMPLE===\n",
+      "Tuple: (10.5, 20.3, 10.5)\n",
+      "first coordinate: 10.5\n"
+     ]
+    }
+   ],
+   "source": [
+    "#----------------------\n",
+    "print(\"\\n===TUPLE EXAMPLE===\")\n",
+    "coordinates=(10.5,20.3,10.5)\n",
+    "print(\"Tuple:\",coordinates)\n",
+    "print(\"first coordinate:\",coordinates[0])\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "id": "053a9eb1-e6c1-4fed-b265-09503375b56d",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Unpacked:x=10.5,y=20.3,z=10.5\n"
+     ]
+    }
+   ],
+   "source": [
+    "#Tuple unpacking\n",
+    "x,y,z=coordinates\n",
+    "print(f\"Unpacked:x={x},y={y},z={z}\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 12,
+   "id": "fc43fece-baf1-46a4-b303-d393d82ec9da",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "5\n",
+      "6\n",
+      "7\n",
+      "8\n",
+      "9\n"
+     ]
+    }
+   ],
+   "source": [
+    "#create a list of 5 numbers and print all elements\n",
+    "numbers=(5,6,7,8,9)\n",
+    "#print all numbers\n",
+    "for num in numbers:\n",
+    "    print(num)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 20,
+   "id": "32c4c24c-8c51-42c7-9e35-f1a1adcf62c7",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "First element: 10\n",
+      "Last element: 50\n"
+     ]
+    }
+   ],
+   "source": [
+    "#print first and last element of a list[10,20,30,40,50]\n",
+    "lst = [10, 20, 30, 40, 50]\n",
+    "\n",
+    "print(\"First element:\", lst[0])\n",
+    "print(\"Last element:\", lst[-1])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 19,
+   "id": "bdaa3911-64f7-4dd6-82ca-fa6b84abc063",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[1, 2, 3, 4, 5, 100]\n"
+     ]
+    }
+   ],
+   "source": [
+    "#add number 100 to the list [1,2,3,4,5]\n",
+    "lst = [1, 2, 3, 4, 5]\n",
+    "\n",
+    "lst.append(100)\n",
+    "\n",
+    "print(lst)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 18,
+   "id": "dad599a3-95a3-49cd-b323-3f9787182c0e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[1, 2, 4, 5]\n"
+     ]
+    }
+   ],
+   "source": [
+    "#remove elements 3 from the list [1,2,3,4,5]\n",
+    "lst = [1, 2, 3, 4, 5]\n",
+    "\n",
+    "lst.remove(3)\n",
+    "\n",
+    "print(lst)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 16,
+   "id": "4075eb5e-e80c-42c5-b070-4ba016a63341",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Sum: 75\n"
+     ]
+    }
+   ],
+   "source": [
+    "#find the sum of all elements in[5,10,15,20,25]\n",
+    "lst = [5, 10, 15, 20, 25]\n",
+    "\n",
+    "total = sum(lst)\n",
+    "\n",
+    "print(\"Sum:\", total)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 17,
+   "id": "d13473eb-bd5f-4656-a036-d014109affec",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Maximum: 9\n",
+      "Minimum: 1\n"
+     ]
+    }
+   ],
+   "source": [
+    "#find the maximum and minimum in[8,3,9,1,6]\n",
+    "lst = [8, 3, 9, 1, 6]\n",
+    "\n",
+    "maximum = max(lst)\n",
+    "minimum = min(lst)\n",
+    "\n",
+    "print(\"Maximum:\", maximum)\n",
+    "print(\"Minimum:\", minimum)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "08384428-033f-4bb1-a12e-aca67ed1aa99",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.9"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
+
